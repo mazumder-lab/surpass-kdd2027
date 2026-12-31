@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper 'Computing an Accuracy-Complexity Tradeoff Frontier of Sum-of-Rules Models' (arXiv:2612.11962)."
+type: software
+title: "Sum-of-Rules Pareto Set Search (SURPASS)"
+abstract: "The SURPASS implementation used in the paper 'Computing an Accuracy-Complexity Tradeoff Frontier of Sum-of-Rules Models' (KDD 2027)."
+authors:
+  - family-names: Lyu
+    given-names: George
+  - family-names: Shim
+    given-names: Youngjae
+  - family-names: Cortez
+    given-names: Paulo
+  - family-names: Mazumder
+    given-names: Rahul
+license: MIT
+repository-code: "https://github.com/mazumder-lab/surpass-kdd2027"
+preferred-citation:
+  type: generic
+  title: "Computing an Accuracy-Complexity Tradeoff Frontier of Sum-of-Rules Models"
+  authors:
+    - family-names: Lyu
+      given-names: George
+    - family-names: Shim
+      given-names: Youngjae
+    - family-names: Cortez
+      given-names: Paulo
+    - family-names: Mazumder
+      given-names: Rahul
+  year: 2026
+  url: "https://arxiv.org/abs/2612.11962"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.11962"
+      description: "arXiv preprint"
+  notes: "Accepted at KDD 2027"

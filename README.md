@@ -1,15 +1,26 @@
 # Sum-of-Rules Pareto Set Search (SURPASS)
 
-This is the SURPASS implementation used for the experiments in "Computing an Accuracy-Complexity Tradeoff Frontier of Sum-of-Rules Models".
+This is the SURPASS implementation used in the paper "Computing an Accuracy-Complexity Tradeoff Frontier of Sum-of-Rules Models". Read the [preprint](https://arxiv.org/abs/2612.11962v1).
 
-This repository is not maintained. It is kept as an artifact for reproducing the paper's experiments.
+This repository is not maintained. It is an artifact associated with the paper.
 
 > [!IMPORTANT]
 > For the up-to-date package, documentation, and usage examples, see [github.com/mazumder-lab/surpass-sum-of-rules](https://github.com/mazumder-lab/surpass-sum-of-rules).
 
 ## Citation
 
-To be added.
+```bibtex
+@misc{surpass2026,
+  title         = {Computing an Accuracy-Complexity Tradeoff Frontier of Sum-of-Rules Models},
+  author        = {Lyu, George and Shim, Youngjae and Cortez, Paulo and Mazumder, Rahul},
+  year          = {2026},
+  eprint        = {2612.11962},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.11962},
+  note          = {Accepted at KDD 2027}
+}
+```
 
 ## Requirements
 
